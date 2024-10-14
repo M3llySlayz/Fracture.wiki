@@ -6,8 +6,8 @@
 - **Move Variants** (such as tap, hold, crouch, and aerial; akin to [Absolute Resonance](https://www.roblox.com/games/17693554367/Absolute-Resonance)) as well as combinations of these variants
 - **Parry** (akin to [Sorcery](https://www.roblox.com/games/15920058010/MAINTENANCE-Sorcery) or [Deepwoken](https://www.roblox.com/games/4111023553/Deepwoken))
 - **Evasive** (akin to SSR)
-- Teleport (akin to FALLEN DOWN)
-- Stamina (along with certain character design limits)
+- **Teleport** (akin to FALLEN DOWN)
+- **Stamina** (along with certain character design limits)
 
 Not all these mechanics will make it in (probably), and more ideas will come down the pipeline as progress goes on.
 
