@@ -34,15 +34,29 @@ _Expanding on this, holding the aerial version of this move could add more ascen
 
 # Parry (Medium)
 
-**Parries** would differ from FD's current Parry system in the fact that you would be able to parry during an opponent's LMB combo, and it wouldn't be a FULL counter, as they could do the same thing back. This adds intensity and strategy to fights so you aren't graced with a feeling of safety as soon as you hit a single LMB.
+**Parry** defaults to _one_ charge that comes back _every 60 seconds_. HOWEVER, this charge only goes away if it it used _in neutral_, like if you're parrying a projectile being thrown at you. This will reflect the projectile back 30% faster (maxing out at 500% speed) and 2x stronger (maxing out at 10x - NOT exponential). You CAN play tennis with projectiles if you're fighting another **Parry** character.
+
+If not used in neutral (such as when being actively LMB'd), **Parry** has infinite uses. However, timing is _key_ for a good **Parry** during these times, as a late timed **Parry** could allow your opponent to act again.
+(I.E. You parry an **Evasive**'s LMB slightly late, allowing them to **Swerve** around you and repeat the process. You can, however, **Parry** this new LMB combo with better timing if you can pull it off.)
 
 **Parry would only be available while standing upright.**
 
+## Parry Clash
+
+In the case of two **Parry** characters fighting, and one hits a slightly late **Parry**, allowing the other to **Parry** the incoming LMB from the first individual, a **Clash** will ensue, involving both characters pushing their weapons against each other and both players button mashing to win. Whoever loses the **Clash** has their weapon pushed down and away, stunning and **Muting** (disabling their moves) them for 5 seconds.
+
 # Evasive (Light)
 
-Similar in intention to **Parry**, **Evasives** would make it so LMBs are escapable. However, there are other ways this could be used. By pressing the Evasive key and the left or right directions while LMBing an opponent, you'd _swerve around to the other side of them_, potentially ruining their **Parry** timing and catching them off guard. (Backstab mechanic?)
+Similar in intention to **Parry**, **Evasives** would make it so LMBs are escapable. However, there are other ways this could be used. By pressing the **Evasive** key and the left or right directions while LMBing an opponent, you'd _**Swerve** around to the other side of them_, potentially ruining their **Parry** timing and catching them off guard. (Backstab mechanic?)
+This also gives you temporary **I-Frames**, so you could **Evade** through projectiles or back from large melee attacks.
 
-**Evasives** by default would start with _two charges_, and a cooldown of _five seconds per charge_. Using an **Evasive** to get around an enemy would count as a charge, so it would take away from escaping an actual combo.
+Additionally, you can use an **Evasive** right after being launched to **Teleport** behind your opponent, completely actionable. _This does put your **Teleport** on cooldown if you have one._
+
+**Evasives** by default would start with _two charges_, and a cooldown of _five seconds per charge_. Using an **Evasive** to **Swerve** around an enemy would count as a charge, so it would take away from escaping an actual combo.
+
+## Evasive Clash
+
+In the case of two **Evasive** characters fighting, and both **Swerve** at the same time, a **Clash** will ensue, creating a tornado surrounding the two individuals. The contest would probably consist of the speed both players can move their mouse in a circle. The loser is thrown out of the tornado, taking damage and having their **Evasives** put on extended cooldown, as well as their Max **Stamina** cut in half, regenerating slowly.
 
 # Teleport (Light(?), Medium)
 
