@@ -1,4 +1,4 @@
-**Fracture** is a Soulshatters-inspired Roblox game produced by Crimson Maelstrom Studios, as a successor to its previous game, FALLEN DOWN.
+**Fracture** is a [Soulshatters](https://www.roblox.com/games/3198259055/SoulShatters-Updated)-inspired Roblox game produced by [Crimson Maelstrom Studios](https://www.roblox.com/groups/34456303/Red-Maelstrom-Studios#!/about), as a successor to its previous game, [FALLEN DOWN](https://www.roblox.com/games/90305779312767/UPDATE-FALLEN-DOWN).
 
 ![An example of this game's theming.](https://github.com/user-attachments/assets/4f2660d2-f2c7-4d5d-b56b-8114f7871a66)
 
