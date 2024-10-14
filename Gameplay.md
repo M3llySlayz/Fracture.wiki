@@ -50,14 +50,16 @@ Similar in intention to **Parry**, **Evasives** would make it so LMBs are escapa
 
 # Stamina (Global)
 
-**Stamina** would work a little differently in Fracture, working with imposed limits on every mechanic to make for _uniform, balanced characters_. You'll see what I mean.
+**Stamina** would work a little differently in **Fracture**, working with imposed limits on every mechanic to make for _uniform, balanced characters_. You'll see what I mean.
 
 Max **Stamina** would default to _125_, and based on certain mechanics, it will either go up or down.
 
 Factors that make it descend would be things like these:
-- Teleport (-25)
-- Evasive (-25 per Evasive)
+- **Teleport** (-25)
+- **Evasive** (-25 per **Evasive**)
 
 For example, a character with two **Evasives** and a **Teleport** would have 50 Max **Stamina**, while a character with two **Evasives** and no **Teleport** would have 75.
 
-Additionally, run speed is affected by these mechanics, and also affects the speed at which **Stamina** drains. A character with two **Evasives** and a **Teleport** would be a very fast character, but they'd only be able to run for about _2.5-3 seconds._ Also, the lower your **Stamina**, the slower you become while running, like anyone would during a sprint.
+Additionally, run speed is affected by these mechanics, and also affects the speed at which **Stamina** drains. A character with two **Evasives** and a **Teleport** would be a very fast character, but they'd only be able to run for about _2.5-3 seconds._ 
+
+Also, the lower your **Stamina**, the slower you become while running, like anyone would during a sprint.
