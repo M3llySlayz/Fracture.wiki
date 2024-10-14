@@ -1,4 +1,5 @@
 **Fracture** is a Soulshatters-inspired Roblox game produced by Crimson Maelstrom Studios, as a successor to its previous game, FALLEN DOWN.
+
 ![An example of this game's theming.](https://github.com/user-attachments/assets/4f2660d2-f2c7-4d5d-b56b-8114f7871a66)
 
 However, this game is projected to be much higher in terms of quality and amount of content. Examples include more mechanics, smoother gameplay, a story mode, an interactive map, original characters, and more.
@@ -35,4 +36,4 @@ I know it seems weird, and I'm very open to suggestions. The "tra-" trend doesn'
 
 ## What is the **Fracture** exactly?
 
-IT's literally a rip in time and space. It can be never be described accurately; you have to be there to truly understand, and even if you managed to describe it well, that description would be void within hours, as it's always shifting and changing. Staying in the **Fracture** too long can fuck with your mental state if you're not ready for it.
+It's literally a rip in time and space. It can be never be described accurately; you have to be there to truly understand, and even if you managed to describe it well, that description would be void within hours, as it's always shifting and changing. Staying in the **Fracture** too long can fuck with your mental state if you're not ready for it.
