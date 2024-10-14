@@ -13,7 +13,9 @@ Not all these mechanics will make it in (probably), and more ideas will come dow
 
 # Tech (Global)
 
-**Tech** occurs when one presses a key right before they hit the ground after being knocked back. This allows them to, in **Fracture**, get up immediately and choose a direction to roll in while doing so or otherwise stay static (as seen in Super Smash Bros. Ultimate). This will most likely have a cooldown of _forty seconds on successful attempts_, and _twenty on failed ones_.
+**Tech** occurs when one presses a key right before they hit the ground after being knocked back. This allows them to, in **Fracture**, get up immediately and choose a direction to roll in while doing so or otherwise stay static (as seen in Super Smash Bros. Ultimate). 
+
+This will most likely have a cooldown of _forty seconds on successful attempts_, and _twenty on failed ones_.
 
 # Burst (Heavy)
 
@@ -26,6 +28,8 @@ Not all these mechanics will make it in (probably), and more ideas will come dow
 # Move Variants (Global)
 
 Kind of self-explanatory, this mechanic allows for certain moves to have different versions based on the conditions. For example, using one move normally could have a character swing a large sword from top to bottom (think KoBK GTC Integrity Grounded), while the crouch version could have that same sword swing at their feet, knocking them over; and the aerial version could be an ascent into the air swinging the sword, knocking the opponent up and away (think of the same KoBK move's aerial version).
+
+
 _Expanding on this, holding the aerial version of this move could add more ascents to the move at the cost of "fall damage" (which wouldn't be a real mechanic, it'd just be a thing on that one move)._
 
 # Parry (Medium)
