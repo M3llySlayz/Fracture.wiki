@@ -1,6 +1,6 @@
 **Fracture**'s gameplay is set to be like Soulshatters with more than one twist. Ideas include:
 
-- **Classes** (Light (**Paperweight**), Medium (**Deadweight**), and Heavy (**Freightweight**) (names are subject to change))
+- **Classes** (currently being debated)
 - **Tech** (akin to FALLEN DOWN)
 - **Burst** (akin to [Your Only Move Is HUSTLE](https://store.steampowered.com/app/2212330/Your_Only_Move_Is_HUSTLE/))
 - **Move Variants** (such as tap, hold, crouch, and aerial; akin to [Absolute Resonance](https://www.roblox.com/games/17693554367/Absolute-Resonance)) as well as combinations of these variants
@@ -17,7 +17,7 @@ Not all these mechanics will make it in (probably), and more ideas will come dow
 
 This will most likely have a cooldown of _forty seconds on successful attempts_, and _twenty on failed ones_.
 
-# Burst (Heavy)
+# Burst (Character Specific)
 
 **Burst** occurs whenever a player chooses while being combo'd that causes a non-damaging explosion around them, returning them to full mobility after a short Debounce and knocking the enemy far enough away (with a stun) that neither player can combo off the occurrence.
 
@@ -32,7 +32,7 @@ Kind of self-explanatory, this mechanic allows for certain moves to have differe
 
 _Expanding on this, holding the aerial version of this move could add more ascents to the move at the cost of "fall damage" (which wouldn't be a real mechanic, it'd just be a thing on that one move)._
 
-# Parry (Medium)
+# Parry (Character Specific)
 
 **Parry** defaults to _one_ charge that comes back _every 60 seconds_. HOWEVER, this charge only goes away if it it used _in neutral_, like if you're parrying a projectile being thrown at you. This will reflect the projectile back 30% faster (maxing out at 500% speed) and 2x stronger (maxing out at 10x - NOT exponential). You CAN play tennis with projectiles if you're fighting another **Parry** character.
 
@@ -49,7 +49,7 @@ In the case of two **Parry** characters fighting, and one hits a slightly late *
 
 Certain characters would have different **Parries** in different situations. For example, a **Time** character may be able to slow a projectile coming near them instead of reflecting it, while **Space** characters could put curve influence on it, arcing it behind the opponent like some obscene type of Blade Ball.
 
-# Evasive (Light)
+# Evasive (Character Specific)
 
 Similar in intention to **Parry**, **Evasives** would make it so LMBs are escapable. However, there are other ways this could be used. By pressing the **Evasive** key and the left or right directions while LMBing an opponent, you'd _**Swerve** around to the other side of them_, potentially ruining their **Parry** timing and catching them off guard. (Backstab mechanic?)
 This also gives you temporary **I-Frames**, so you could **Evade** through projectiles or back from large melee attacks.
@@ -62,7 +62,7 @@ Additionally, you can use an **Evasive** right after being launched to **Telepor
 
 In the case of two **Evasive** characters fighting, and both **Swerve** at the same time, a **Clash** will ensue, creating a tornado surrounding the two individuals. The contest would probably consist of the speed both players can move their mouse in a circle. The loser is thrown out of the tornado, taking damage and having their **Evasives** put on extended cooldown, as well as their Max **Stamina** cut in half, regenerating slowly.
 
-# Teleport (Light(?), Medium)
+# Teleport (Character Specific)
 
 **Teleport** allows you to press a button to _"blink"_ to a location, this location usually being your opponent. _Its range would vary with each character_, and it may or may not require **Stamina** usage.
 
