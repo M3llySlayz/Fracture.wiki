@@ -45,6 +45,10 @@ If not used in neutral (such as when being actively LMB'd), **Parry** has infini
 
 In the case of two **Parry** characters fighting, and one hits a slightly late **Parry**, allowing the other to **Parry** the incoming LMB from the first individual, a **Clash** will ensue, involving both characters pushing their weapons against each other and both players button mashing to win. Whoever loses the **Clash** has their weapon pushed down and away, stunning and **Muting** (disabling their moves) them for 5 seconds.
 
+## Special Parries
+
+Certain characters would have different **Parries** in different situations. For example, a **Time** character may be able to slow a projectile coming near them instead of reflecting it, while **Space** characters could put curve influence on it, arcing it behind the opponent like some obscene type of Blade Ball.
+
 # Evasive (Light)
 
 Similar in intention to **Parry**, **Evasives** would make it so LMBs are escapable. However, there are other ways this could be used. By pressing the **Evasive** key and the left or right directions while LMBing an opponent, you'd _**Swerve** around to the other side of them_, potentially ruining their **Parry** timing and catching them off guard. (Backstab mechanic?)
