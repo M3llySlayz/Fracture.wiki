@@ -36,4 +36,4 @@ I know it seems weird, and I'm very open to suggestions. The "tra-" trend doesn'
 
 ## What is the **Fracture** exactly?
 
-It's literally a rip in time and space. It can be never be described accurately; you have to be there to truly understand, and even if you managed to describe it well, that description would be void within hours, as it's always shifting and changing. Staying in the **Fracture** too long can fuck with your mental state if you're not ready for it.
+It's literally a rip in time and space. It can be never be described accurately; you have to be there to truly understand. Even if you managed to describe it well, that description would be void within hours; it's always shifting and changing. Staying in the **Fracture** too long can fuck with your mental state if you're not ready for it.
