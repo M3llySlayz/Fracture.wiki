@@ -1,7 +1,11 @@
 # Characters
 
 ## Gods
-* Kronos (name pending) - god of Time and Space
+The format is as follows:
+
+Name [Reincarnation name] - god of insert thing
+
+* Kronos [Knos] - god of Time and Space
 * Stellarain [Stella] - god of the cosmos
 * Geodome [Geo] - god of matter (specifically planetary matter)
 * (name pending) - god of magic (any and all supernatural ability)
