@@ -23,6 +23,8 @@ Each of the newly reincarnated gods fall unconscious into the new rift caused by
 
 After this, Kronos himself reincarnates after expending all that energy, and he too falls into the Fracture with no memories.
 
+## Beginnings
+
 From here, it's VERY difficult to explain. Two timelines exist, but one happens way before the other. In this first timeline, Kronos goes on a journey to find out who he is, and some sort of _influence_ makes him his old self again: angry, selfish, and power-hungry. 
 
 With his powers back and his old personality reinvigorated, he jumps to another timeline, freshly made, that starts right on his sixteenth birthday with the intent of finding the Kronos in this timeline and killing him, absorbing his power, and becoming even more insanely overpowered. 
