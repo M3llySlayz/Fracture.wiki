@@ -18,4 +18,9 @@ If you don't know what that is, here.
 
 # Main Story
 ## Initial Fight
-Don't wanna get into the details right now, it's late at night; but essentially, Kronos has a fight against the rest of the council, and makes a cut infused with such Time and Space energy that it rips the gods of their powers and creates such a disturbance that it changes a single number in the time and space formulas, causing the Climactic Conundrum in Project: Seasons.
+Don't wanna get into the details right now, it's late at night; but essentially, Kronos has a fight against the rest of the council, and makes a cut infused with such ChronoSpatial energy that it instantly reincarnates all of the gods and creates such a disturbance that it changes a single number in the time and space formulas, causing the Climatic Conundrum in Project: Seasons.
+Each of the newly reincarnated gods fall unconscious into the new rift caused by this cut, which is called the Fracture. They lose all their memories, and are now in baby forms (think Mario turning small and cute whenever he gets hit, except these guys, like, age. Basically they turn six and grow up over the years).
+
+After this, Kronos himself reincarnates after expending all that energy, and he too falls into the Fracture with no memories.
+
+From here, it's VERY difficult to explain. Two timelines exist, but one happens way before the other. In this first timeline, Kronos goes on a journey to find out who he is, and some sort of _influence_ makes him his old self again: angry, selfish, and power-hungry. With his powers back and his old personality reinvigorated, he jumps to another timeline, freshly made, that starts right on his sixteenth birthday with the intent of finding the Kronos in this timeline and killing him, absorbing his power, and becoming even more insanely overpowered. Ideally, story mode would begin with YOU as the new reincarnated Kronos waking up on your sixteenth birthday, ready to go find out who you are, and (maybe) defeating this other Kronos along the way.
